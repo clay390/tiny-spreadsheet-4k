@@ -4,4 +4,4 @@
 [![rank](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/clay390/tiny-spreadsheet-4k/rank.svg)](https://make.fun/c/tiny-spreadsheet-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/clay390/tiny-spreadsheet-4k/reward.svg)](https://make.fun/c/tiny-spreadsheet-01-run-20261201)
 
-Tiny spreadsheet evaluator, readable hand-written `main.ts`, Node built-ins only.
+Tiny spreadsheet evaluator — readable hand-written `main.ts`, Node built-ins only.
